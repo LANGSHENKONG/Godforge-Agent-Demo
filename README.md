@@ -1,2 +1,17 @@
 # Godforge-Agent-Demo
-Local Agent workflow &amp; measurable evolution meta-learning prototype (non-AGI, reproducible, snapshot/rollback).
+
+本地智能体工作流与可测量的演化元学习原型（非 AGI，可复现，快照/回滚）。
+
+## 公开演示包下载
+
+- 公开演示包（ZIP）：https://pan.quark.cn/s/4393be6f4b00
+- 运行报告（HTML）：https://pan.quark.cn/s/6416f65384c7 提取码：LQmN
+
+> 请下载到本地解压运行，勿使用网盘在线解压。  
+> 本项目是可测量的演化元学习 / 本地 Agent 流程骨架，**不是 AGI**。
+
+## 说明
+
+- 纯 Python3 标准库核心，23 项单元测试通过。
+- 包含数据摄取、引用/冲突/stale/拒答、自测评估、HTML 报告、快照回滚。
+- 仅限学习研究与复现，转载保留出处与非 AGI 声明，禁止商用转售。
